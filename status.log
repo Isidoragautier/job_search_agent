@@ -2936,3 +2936,30 @@
 2026-11-27 19:04:58,637 - __main__ - INFO -   [Keyword] Woolworths | CRM & Loyalty Manager | score=2
 2026-11-27 19:05:00,101 - __main__ - INFO - Email sent successfully
 2026-11-27 19:05:00,101 - __main__ - INFO - Sent 4 new matches (method: keyword)
+2026-11-28 17:39:11,766 - __main__ - INFO - Amazon query 'analyst' returned 5 raw jobs
+2026-11-28 17:39:12,107 - __main__ - INFO - Amazon query 'planner' returned 1 raw jobs
+2026-11-28 17:39:12,529 - __main__ - INFO - Amazon query 'planning' returned 20 raw jobs
+2026-11-28 17:39:13,357 - __main__ - INFO - Amazon query 'marketing' returned 20 raw jobs
+2026-11-28 17:39:14,067 - __main__ - INFO - Amazon query 'insights' returned 20 raw jobs
+2026-11-28 17:39:17,538 - __main__ - INFO - Woolworths search 'analyst' found 13 raw jobs
+2026-11-28 17:39:20,717 - __main__ - INFO - Woolworths search 'cartology' found 9 raw jobs
+2026-11-28 17:39:23,581 - __main__ - INFO - Woolworths search 'ecommerce' found 6 raw jobs
+2026-11-28 17:39:27,267 - __main__ - INFO - Woolworths search 'commercial' found 14 raw jobs
+2026-11-28 17:39:30,786 - __main__ - INFO - Woolworths search 'data' found 12 raw jobs
+2026-11-28 17:39:34,708 - __main__ - INFO - Woolworths search 'planner' found 18 raw jobs
+2026-11-28 17:39:38,773 - __main__ - INFO - Woolworths search 'planning' found 13 raw jobs
+2026-11-28 17:39:42,309 - __main__ - INFO - Woolworths search 'marketing' found 8 raw jobs
+2026-11-28 17:39:45,175 - __main__ - INFO - Woolworths search 'crm' found 0 raw jobs
+2026-11-28 17:39:48,771 - __main__ - INFO - Woolworths search 'insights' found 1 raw jobs
+2026-11-28 17:39:48,772 - __main__ - INFO - Woolworths returned 94 raw jobs total (deduplicated)
+2026-11-28 17:39:48,772 - __main__ - INFO - Total unique jobs collected: 145
+2026-11-28 17:39:48,772 - __main__ - INFO - Jobs after location filter: 77
+2026-11-28 17:39:48,772 - __main__ - INFO - New candidates (not previously sent): 6
+2026-11-28 17:39:48,873 - __main__ - ERROR - Claude API scoring failed, falling back to keyword scoring: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages
+2026-11-28 17:39:48,874 - __main__ - INFO -   [Keyword] Woolworths | Category Assistant - Confectionery  15m | score=1
+2026-11-28 17:39:48,874 - __main__ - INFO -   [Keyword] Woolworths | Marketing Assistant - Social Media | score=1
+2026-11-28 17:39:48,874 - __main__ - INFO -   [Keyword] Woolworths | CRM & Loyalty Manager | score=2
+2026-11-28 17:39:48,874 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-11-28 17:39:48,874 - __main__ - INFO -   [Keyword] Woolworths | Online Manager | score=2
+2026-11-28 17:39:48,874 - __main__ - INFO -   [Keyword] Woolworths | Assistant Designer | score=1
+2026-11-28 17:39:48,874 - __main__ - INFO - No new matching jobs today
