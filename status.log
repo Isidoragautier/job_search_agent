@@ -2995,3 +2995,39 @@
 2026-11-29 17:59:22,473 - __main__ - INFO -   [Keyword] Woolworths | Online Manager | score=2
 2026-11-29 17:59:22,473 - __main__ - INFO -   [Keyword] Woolworths | Assistant Designer | score=1
 2026-11-29 17:59:22,473 - __main__ - INFO - No new matching jobs today
+2026-11-30 22:43:50,881 - __main__ - INFO - Amazon query 'analyst' returned 4 raw jobs
+2026-11-30 22:43:51,139 - __main__ - INFO - Amazon query 'planner' returned 2 raw jobs
+2026-11-30 22:43:51,992 - __main__ - INFO - Amazon query 'planning' returned 20 raw jobs
+2026-11-30 22:43:52,566 - __main__ - INFO - Amazon query 'marketing' returned 20 raw jobs
+2026-11-30 22:43:52,942 - __main__ - INFO - Amazon query 'insights' returned 20 raw jobs
+2026-11-30 22:43:56,685 - __main__ - INFO - Woolworths search 'analyst' found 15 raw jobs
+2026-11-30 22:44:00,187 - __main__ - INFO - Woolworths search 'cartology' found 8 raw jobs
+2026-11-30 22:44:03,881 - __main__ - INFO - Woolworths search 'ecommerce' found 6 raw jobs
+2026-11-30 22:44:07,661 - __main__ - INFO - Woolworths search 'commercial' found 14 raw jobs
+2026-11-30 22:44:11,466 - __main__ - INFO - Woolworths search 'data' found 7 raw jobs
+2026-11-30 22:44:15,735 - __main__ - INFO - Woolworths search 'planner' found 18 raw jobs
+2026-11-30 22:44:19,427 - __main__ - INFO - Woolworths search 'planning' found 12 raw jobs
+2026-11-30 22:44:23,031 - __main__ - INFO - Woolworths search 'marketing' found 7 raw jobs
+2026-11-30 22:44:26,236 - __main__ - INFO - Woolworths search 'crm' found 0 raw jobs
+2026-11-30 22:44:30,251 - __main__ - INFO - Woolworths search 'insights' found 0 raw jobs
+2026-11-30 22:44:30,252 - __main__ - INFO - Woolworths returned 87 raw jobs total (deduplicated)
+2026-11-30 22:44:30,252 - __main__ - INFO - Total unique jobs collected: 139
+2026-11-30 22:44:30,253 - __main__ - INFO - Jobs after location filter: 80
+2026-11-30 22:44:30,253 - __main__ - INFO - New candidates (not previously sent): 14
+2026-11-30 22:44:30,358 - __main__ - ERROR - Claude API scoring failed, falling back to keyword scoring: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages
+2026-11-30 22:44:30,359 - __main__ - INFO -   [Keyword] Amazon | Software Development Manager, Cabling Services | score=8
+2026-11-30 22:44:30,359 - __main__ - INFO -   [Keyword] Amazon | Agency Development Manager, Amazon Ads | score=4
+2026-11-30 22:44:30,359 - __main__ - INFO -   [Keyword] Amazon | Retail Director AU, World Wide Stores | score=5
+2026-11-30 22:44:30,360 - __main__ - INFO -   [Keyword] Amazon | Data and AI Delivery Consultant, Data and AI Practice  | score=9
+2026-11-30 22:44:30,360 - __main__ - INFO -   [Keyword] Woolworths | Category Assistant - Confectionery  15m | score=1
+2026-11-30 22:44:30,360 - __main__ - INFO -   [Keyword] Woolworths | Marketing Assistant - Social Media | score=1
+2026-11-30 22:44:30,360 - __main__ - INFO -   [Keyword] Woolworths | Senior Learning Lead - Perf & Exp | score=5
+2026-11-30 22:44:30,360 - __main__ - INFO -   [Keyword] Woolworths | Store Manager | score=2
+2026-11-30 22:44:30,360 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-11-30 22:44:30,360 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-11-30 22:44:30,360 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-11-30 22:44:30,360 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-11-30 22:44:30,360 - __main__ - INFO -   [Keyword] Woolworths | Snr Learning Lead - Design & Quality | score=6
+2026-11-30 22:44:30,360 - __main__ - INFO -   [Keyword] Woolworths | CRM & Loyalty Manager | score=2
+2026-11-30 22:44:32,088 - __main__ - INFO - Email sent successfully
+2026-11-30 22:44:32,088 - __main__ - INFO - Sent 6 new matches (method: keyword)
