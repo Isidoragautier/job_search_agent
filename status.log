@@ -3067,3 +3067,35 @@
 2026-12-02 07:03:53,959 - __main__ - INFO -   [Keyword] Woolworths | Online Manager | score=2
 2026-12-02 07:03:56,364 - __main__ - INFO - Email sent successfully
 2026-12-02 07:03:56,365 - __main__ - INFO - Sent 7 new matches (method: keyword)
+2026-12-03 11:45:40,923 - __main__ - INFO - Amazon query 'analyst' returned 6 raw jobs
+2026-12-03 11:45:41,324 - __main__ - INFO - Amazon query 'planner' returned 2 raw jobs
+2026-12-03 11:45:41,887 - __main__ - INFO - Amazon query 'planning' returned 20 raw jobs
+2026-12-03 11:45:42,554 - __main__ - INFO - Amazon query 'marketing' returned 20 raw jobs
+2026-12-03 11:45:43,009 - __main__ - INFO - Amazon query 'insights' returned 20 raw jobs
+2026-12-03 11:45:46,904 - __main__ - INFO - Woolworths search 'analyst' found 16 raw jobs
+2026-12-03 11:45:50,119 - __main__ - INFO - Woolworths search 'cartology' found 8 raw jobs
+2026-12-03 11:45:53,961 - __main__ - INFO - Woolworths search 'ecommerce' found 9 raw jobs
+2026-12-03 11:45:58,106 - __main__ - INFO - Woolworths search 'commercial' found 13 raw jobs
+2026-12-03 11:46:02,252 - __main__ - INFO - Woolworths search 'data' found 10 raw jobs
+2026-12-03 11:46:07,321 - __main__ - INFO - Woolworths search 'planner' found 16 raw jobs
+2026-12-03 11:46:11,346 - __main__ - INFO - Woolworths search 'planning' found 10 raw jobs
+2026-12-03 11:46:15,100 - __main__ - INFO - Woolworths search 'marketing' found 6 raw jobs
+2026-12-03 11:46:18,080 - __main__ - INFO - Woolworths search 'crm' found 1 raw jobs
+2026-12-03 11:46:21,689 - __main__ - INFO - Woolworths search 'insights' found 1 raw jobs
+2026-12-03 11:46:21,690 - __main__ - INFO - Woolworths returned 90 raw jobs total (deduplicated)
+2026-12-03 11:46:21,690 - __main__ - INFO - Total unique jobs collected: 143
+2026-12-03 11:46:21,690 - __main__ - INFO - Jobs after location filter: 79
+2026-12-03 11:46:21,690 - __main__ - INFO - New candidates (not previously sent): 10
+2026-12-03 11:46:21,811 - __main__ - ERROR - Claude API scoring failed, falling back to keyword scoring: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages
+2026-12-03 11:46:21,812 - __main__ - INFO -   [Keyword] Amazon | Senior Software Development Engineer,  Global Connectivity and Network Availability (GCNA) | score=8
+2026-12-03 11:46:21,812 - __main__ - INFO -   [Keyword] Woolworths | Category Assistant - Sporting & Fitness | score=1
+2026-12-03 11:46:21,812 - __main__ - INFO -   [Keyword] Woolworths | Marketing Assistant - Social Media | score=1
+2026-12-03 11:46:21,812 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-03 11:46:21,812 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-03 11:46:21,812 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-03 11:46:21,813 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-03 11:46:21,813 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-03 11:46:21,813 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-03 11:46:21,813 - __main__ - INFO -   [Keyword] Woolworths | CRM & Loyalty Manager | score=2
+2026-12-03 11:46:25,671 - __main__ - INFO - Email sent successfully
+2026-12-03 11:46:25,671 - __main__ - INFO - Sent 1 new matches (method: keyword)
