@@ -3225,3 +3225,36 @@
 2026-12-07 23:02:28,402 - __main__ - INFO -   [Keyword] Woolworths | CRM & Loyalty Manager | score=2
 2026-12-07 23:02:31,329 - __main__ - INFO - Email sent successfully
 2026-12-07 23:02:31,329 - __main__ - INFO - Sent 3 new matches (method: keyword)
+2026-12-08 21:27:32,227 - __main__ - INFO - Amazon query 'analyst' returned 5 raw jobs
+2026-12-08 21:27:32,811 - __main__ - INFO - Amazon query 'planner' returned 3 raw jobs
+2026-12-08 21:27:33,706 - __main__ - INFO - Amazon query 'planning' returned 20 raw jobs
+2026-12-08 21:27:34,060 - __main__ - INFO - Amazon query 'marketing' returned 20 raw jobs
+2026-12-08 21:27:34,378 - __main__ - INFO - Amazon query 'insights' returned 20 raw jobs
+2026-12-08 21:27:37,994 - __main__ - INFO - Woolworths search 'analyst' found 14 raw jobs
+2026-12-08 21:27:41,321 - __main__ - INFO - Woolworths search 'cartology' found 10 raw jobs
+2026-12-08 21:27:44,870 - __main__ - INFO - Woolworths search 'ecommerce' found 9 raw jobs
+2026-12-08 21:27:48,622 - __main__ - INFO - Woolworths search 'commercial' found 12 raw jobs
+2026-12-08 21:27:52,663 - __main__ - INFO - Woolworths search 'data' found 7 raw jobs
+2026-12-08 21:27:57,532 - __main__ - INFO - Woolworths search 'planner' found 18 raw jobs
+2026-12-08 21:28:01,695 - __main__ - INFO - Woolworths search 'planning' found 10 raw jobs
+2026-12-08 21:28:05,516 - __main__ - INFO - Woolworths search 'marketing' found 6 raw jobs
+2026-12-08 21:28:08,521 - __main__ - INFO - Woolworths search 'crm' found 0 raw jobs
+2026-12-08 21:28:12,295 - __main__ - INFO - Woolworths search 'insights' found 0 raw jobs
+2026-12-08 21:28:12,296 - __main__ - INFO - Woolworths returned 86 raw jobs total (deduplicated)
+2026-12-08 21:28:12,296 - __main__ - INFO - Total unique jobs collected: 138
+2026-12-08 21:28:12,297 - __main__ - INFO - Jobs after location filter: 76
+2026-12-08 21:28:12,297 - __main__ - INFO - New candidates (not previously sent): 11
+2026-12-08 21:28:12,379 - __main__ - ERROR - Claude API scoring failed, falling back to keyword scoring: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages
+2026-12-08 21:28:12,380 - __main__ - INFO -   [Keyword] Amazon | NW Deployment Planner, Global Network Delivery (GND) | score=6
+2026-12-08 21:28:12,380 - __main__ - INFO -   [Keyword] Amazon | On The Road Manager (Logistics Supervisor), AMZL | score=5
+2026-12-08 21:28:12,380 - __main__ - INFO -   [Keyword] Amazon | On the Road Manager (Logistics Supervisor), AMZL | score=5
+2026-12-08 21:28:12,380 - __main__ - INFO -   [Keyword] Woolworths | Client Partnerships Manager | score=11
+2026-12-08 21:28:12,380 - __main__ - INFO -   [Keyword] Woolworths | Marketing Assistant - Social Media | score=1
+2026-12-08 21:28:12,380 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-08 21:28:12,380 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-08 21:28:12,380 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-08 21:28:12,380 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-08 21:28:12,381 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-08 21:28:12,381 - __main__ - INFO -   [Keyword] Woolworths | CRM & Loyalty Manager | score=2
+2026-12-08 21:28:13,391 - __main__ - INFO - Email sent successfully
+2026-12-08 21:28:13,391 - __main__ - INFO - Sent 4 new matches (method: keyword)
