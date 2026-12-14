@@ -3381,3 +3381,35 @@
 2026-12-13 01:19:52,491 - __main__ - INFO -   [Keyword] Woolworths | Assistant Store Manager | score=2
 2026-12-13 01:19:52,491 - __main__ - INFO -   [Keyword] Woolworths | Grocery Manager | score=2
 2026-12-13 01:19:52,491 - __main__ - INFO - No new matching jobs today
+2026-12-14 01:07:25,260 - __main__ - INFO - Amazon query 'analyst' returned 5 raw jobs
+2026-12-14 01:07:26,025 - __main__ - INFO - Amazon query 'planner' returned 3 raw jobs
+2026-12-14 01:07:27,321 - __main__ - INFO - Amazon query 'planning' returned 20 raw jobs
+2026-12-14 01:07:27,724 - __main__ - INFO - Amazon query 'marketing' returned 20 raw jobs
+2026-12-14 01:07:28,307 - __main__ - INFO - Amazon query 'insights' returned 20 raw jobs
+2026-12-14 01:07:32,358 - __main__ - INFO - Woolworths search 'analyst' found 12 raw jobs
+2026-12-14 01:07:36,507 - __main__ - INFO - Woolworths search 'cartology' found 9 raw jobs
+2026-12-14 01:07:40,669 - __main__ - INFO - Woolworths search 'ecommerce' found 7 raw jobs
+2026-12-14 01:07:44,270 - __main__ - INFO - Woolworths search 'commercial' found 12 raw jobs
+2026-12-14 01:07:48,341 - __main__ - INFO - Woolworths search 'data' found 7 raw jobs
+2026-12-14 01:07:52,534 - __main__ - INFO - Woolworths search 'planner' found 18 raw jobs
+2026-12-14 01:07:56,741 - __main__ - INFO - Woolworths search 'planning' found 9 raw jobs
+2026-12-14 01:08:02,083 - __main__ - INFO - Woolworths search 'marketing' found 3 raw jobs
+2026-12-14 01:08:05,808 - __main__ - INFO - Woolworths search 'crm' found 0 raw jobs
+2026-12-14 01:08:09,982 - __main__ - INFO - Woolworths search 'insights' found 0 raw jobs
+2026-12-14 01:08:09,983 - __main__ - INFO - Woolworths returned 77 raw jobs total (deduplicated)
+2026-12-14 01:08:09,983 - __main__ - INFO - Total unique jobs collected: 134
+2026-12-14 01:08:09,984 - __main__ - INFO - Jobs after location filter: 67
+2026-12-14 01:08:09,984 - __main__ - INFO - New candidates (not previously sent): 11
+2026-12-14 01:08:10,117 - __main__ - ERROR - Claude API scoring failed, falling back to keyword scoring: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages
+2026-12-14 01:08:10,118 - __main__ - INFO -   [Keyword] Woolworths | Marketing Assistant - Social Media | score=1
+2026-12-14 01:08:10,118 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-14 01:08:10,119 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-14 01:08:10,119 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-14 01:08:10,119 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-14 01:08:10,119 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-14 01:08:10,119 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-14 01:08:10,119 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-14 01:08:10,119 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-14 01:08:10,119 - __main__ - INFO -   [Keyword] Woolworths | Assistant Store Manager | score=2
+2026-12-14 01:08:10,119 - __main__ - INFO -   [Keyword] Woolworths | CRM & Loyalty Manager | score=2
+2026-12-14 01:08:10,119 - __main__ - INFO - No new matching jobs today
