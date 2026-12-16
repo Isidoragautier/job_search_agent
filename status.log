@@ -3485,3 +3485,36 @@
 2026-12-16 04:26:03,530 - __main__ - INFO -   [Keyword] Woolworths | CRM & Loyalty Manager | score=2
 2026-12-16 04:26:05,631 - __main__ - INFO - Email sent successfully
 2026-12-16 04:26:05,632 - __main__ - INFO - Sent 1 new matches (method: keyword)
+2026-12-16 19:31:02,680 - __main__ - INFO - Amazon query 'analyst' returned 5 raw jobs
+2026-12-16 19:31:02,904 - __main__ - INFO - Amazon query 'planner' returned 4 raw jobs
+2026-12-16 19:31:03,142 - __main__ - INFO - Amazon query 'planning' returned 20 raw jobs
+2026-12-16 19:31:04,243 - __main__ - INFO - Amazon query 'marketing' returned 20 raw jobs
+2026-12-16 19:31:04,488 - __main__ - INFO - Amazon query 'insights' returned 20 raw jobs
+2026-12-16 19:31:04,778 - __main__ - ERROR - Woolworths fetch failed for 'analyst' page 0: 403 Client Error: Forbidden for url: https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?search=analyst&jobOffset=0
+2026-12-16 19:31:04,778 - __main__ - INFO - Woolworths search 'analyst' found 0 raw jobs
+2026-12-16 19:31:04,936 - __main__ - ERROR - Woolworths fetch failed for 'cartology' page 0: 403 Client Error: Forbidden for url: https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?search=cartology&jobOffset=0
+2026-12-16 19:31:04,936 - __main__ - INFO - Woolworths search 'cartology' found 0 raw jobs
+2026-12-16 19:31:05,116 - __main__ - ERROR - Woolworths fetch failed for 'ecommerce' page 0: 403 Client Error: Forbidden for url: https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?search=ecommerce&jobOffset=0
+2026-12-16 19:31:05,116 - __main__ - INFO - Woolworths search 'ecommerce' found 0 raw jobs
+2026-12-16 19:31:05,279 - __main__ - ERROR - Woolworths fetch failed for 'commercial' page 0: 403 Client Error: Forbidden for url: https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?search=commercial&jobOffset=0
+2026-12-16 19:31:05,279 - __main__ - INFO - Woolworths search 'commercial' found 0 raw jobs
+2026-12-16 19:31:05,439 - __main__ - ERROR - Woolworths fetch failed for 'data' page 0: 403 Client Error: Forbidden for url: https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?search=data&jobOffset=0
+2026-12-16 19:31:05,439 - __main__ - INFO - Woolworths search 'data' found 0 raw jobs
+2026-12-16 19:31:05,621 - __main__ - ERROR - Woolworths fetch failed for 'planner' page 0: 403 Client Error: Forbidden for url: https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?search=planner&jobOffset=0
+2026-12-16 19:31:05,621 - __main__ - INFO - Woolworths search 'planner' found 0 raw jobs
+2026-12-16 19:31:05,770 - __main__ - ERROR - Woolworths fetch failed for 'planning' page 0: 403 Client Error: Forbidden for url: https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?search=planning&jobOffset=0
+2026-12-16 19:31:05,770 - __main__ - INFO - Woolworths search 'planning' found 0 raw jobs
+2026-12-16 19:31:05,929 - __main__ - ERROR - Woolworths fetch failed for 'marketing' page 0: 403 Client Error: Forbidden for url: https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?search=marketing&jobOffset=0
+2026-12-16 19:31:05,929 - __main__ - INFO - Woolworths search 'marketing' found 0 raw jobs
+2026-12-16 19:31:06,121 - __main__ - ERROR - Woolworths fetch failed for 'crm' page 0: 403 Client Error: Forbidden for url: https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?search=crm&jobOffset=0
+2026-12-16 19:31:06,121 - __main__ - INFO - Woolworths search 'crm' found 0 raw jobs
+2026-12-16 19:31:06,272 - __main__ - ERROR - Woolworths fetch failed for 'insights' page 0: 403 Client Error: Forbidden for url: https://careers.woolworthsgroup.com.au/en_GB/apply/search-jobs?search=insights&jobOffset=0
+2026-12-16 19:31:06,272 - __main__ - INFO - Woolworths search 'insights' found 0 raw jobs
+2026-12-16 19:31:06,273 - __main__ - INFO - Woolworths returned 0 raw jobs total (deduplicated)
+2026-12-16 19:31:06,273 - __main__ - INFO - Total unique jobs collected: 64
+2026-12-16 19:31:06,273 - __main__ - INFO - Jobs after location filter: 32
+2026-12-16 19:31:06,273 - __main__ - INFO - New candidates (not previously sent): 1
+2026-12-16 19:31:06,387 - __main__ - ERROR - Claude API scoring failed, falling back to keyword scoring: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages
+2026-12-16 19:31:06,388 - __main__ - INFO -   [Keyword] Amazon | Procurement Ops Specialist, DCSP | score=7
+2026-12-16 19:31:07,588 - __main__ - INFO - Email sent successfully
+2026-12-16 19:31:07,588 - __main__ - INFO - Sent 1 new matches (method: keyword)
