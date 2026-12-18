@@ -3548,3 +3548,34 @@
 2026-12-17 15:54:04,406 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
 2026-12-17 15:54:06,087 - __main__ - INFO - Email sent successfully
 2026-12-17 15:54:06,088 - __main__ - INFO - Sent 2 new matches (method: keyword)
+2026-12-18 15:51:14,766 - __main__ - INFO - Amazon query 'analyst' returned 4 raw jobs
+2026-12-18 15:51:15,095 - __main__ - INFO - Amazon query 'planner' returned 4 raw jobs
+2026-12-18 15:51:15,405 - __main__ - INFO - Amazon query 'planning' returned 20 raw jobs
+2026-12-18 15:51:16,387 - __main__ - INFO - Amazon query 'marketing' returned 20 raw jobs
+2026-12-18 15:51:16,715 - __main__ - INFO - Amazon query 'insights' returned 20 raw jobs
+2026-12-18 15:51:21,017 - __main__ - INFO - Woolworths search 'analyst' found 13 raw jobs
+2026-12-18 15:51:24,180 - __main__ - INFO - Woolworths search 'cartology' found 8 raw jobs
+2026-12-18 15:51:27,214 - __main__ - INFO - Woolworths search 'ecommerce' found 6 raw jobs
+2026-12-18 15:51:31,443 - __main__ - INFO - Woolworths search 'commercial' found 13 raw jobs
+2026-12-18 15:51:35,260 - __main__ - INFO - Woolworths search 'data' found 10 raw jobs
+2026-12-18 15:51:39,077 - __main__ - INFO - Woolworths search 'planner' found 18 raw jobs
+2026-12-18 15:51:42,806 - __main__ - INFO - Woolworths search 'planning' found 12 raw jobs
+2026-12-18 15:51:46,129 - __main__ - INFO - Woolworths search 'marketing' found 2 raw jobs
+2026-12-18 15:51:49,326 - __main__ - INFO - Woolworths search 'crm' found 0 raw jobs
+2026-12-18 15:51:53,394 - __main__ - INFO - Woolworths search 'insights' found 0 raw jobs
+2026-12-18 15:51:53,395 - __main__ - INFO - Woolworths returned 82 raw jobs total (deduplicated)
+2026-12-18 15:51:53,395 - __main__ - INFO - Total unique jobs collected: 146
+2026-12-18 15:51:53,395 - __main__ - INFO - Jobs after location filter: 69
+2026-12-18 15:51:53,395 - __main__ - INFO - New candidates (not previously sent): 9
+2026-12-18 15:51:53,513 - __main__ - ERROR - Claude API scoring failed, falling back to keyword scoring: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages
+2026-12-18 15:51:53,514 - __main__ - INFO -   [Keyword] Amazon | Ecommerce Growth Manager, AU Global Store | score=7
+2026-12-18 15:51:53,514 - __main__ - INFO -   [Keyword] Woolworths | Fleet Coordinator - NSW | score=2
+2026-12-18 15:51:53,515 - __main__ - INFO -   [Keyword] Woolworths | Store Manager | score=2
+2026-12-18 15:51:53,515 - __main__ - INFO -   [Keyword] Woolworths | International Operations Specialist | score=3
+2026-12-18 15:51:53,515 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-18 15:51:53,515 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-18 15:51:53,515 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-18 15:51:53,515 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-18 15:51:53,515 - __main__ - INFO -   [Keyword] Woolworths | Commercial & Solutions Manager | score=5
+2026-12-18 15:51:54,785 - __main__ - INFO - Email sent successfully
+2026-12-18 15:51:54,785 - __main__ - INFO - Sent 3 new matches (method: keyword)
