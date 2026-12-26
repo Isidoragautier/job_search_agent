@@ -3813,3 +3813,37 @@
 2026-12-25 16:42:26,202 - __main__ - INFO -   [Keyword] Woolworths | Online Manager | score=2
 2026-12-25 16:42:26,202 - __main__ - INFO -   [Keyword] Woolworths | Grocery Manager | score=2
 2026-12-25 16:42:26,202 - __main__ - INFO - No new matching jobs today
+2026-12-26 15:45:42,305 - __main__ - ERROR - Amazon fetch failed for 'analyst': Expecting value: line 1 column 1 (char 0)
+2026-12-26 15:45:42,307 - __main__ - INFO - Amazon query 'analyst' returned 0 raw jobs
+2026-12-26 15:45:42,805 - __main__ - ERROR - Amazon fetch failed for 'planner': Expecting value: line 1 column 1 (char 0)
+2026-12-26 15:45:42,806 - __main__ - INFO - Amazon query 'planner' returned 0 raw jobs
+2026-12-26 15:45:43,334 - __main__ - ERROR - Amazon fetch failed for 'planning': Expecting value: line 1 column 1 (char 0)
+2026-12-26 15:45:43,336 - __main__ - INFO - Amazon query 'planning' returned 0 raw jobs
+2026-12-26 15:45:43,813 - __main__ - ERROR - Amazon fetch failed for 'marketing': Expecting value: line 1 column 1 (char 0)
+2026-12-26 15:45:43,814 - __main__ - INFO - Amazon query 'marketing' returned 0 raw jobs
+2026-12-26 15:45:44,370 - __main__ - ERROR - Amazon fetch failed for 'insights': Expecting value: line 1 column 1 (char 0)
+2026-12-26 15:45:44,371 - __main__ - INFO - Amazon query 'insights' returned 0 raw jobs
+2026-12-26 15:45:48,468 - __main__ - INFO - Woolworths search 'analyst' found 8 raw jobs
+2026-12-26 15:45:52,308 - __main__ - INFO - Woolworths search 'cartology' found 5 raw jobs
+2026-12-26 15:45:55,869 - __main__ - INFO - Woolworths search 'ecommerce' found 5 raw jobs
+2026-12-26 15:46:00,459 - __main__ - INFO - Woolworths search 'commercial' found 13 raw jobs
+2026-12-26 15:46:04,386 - __main__ - INFO - Woolworths search 'data' found 6 raw jobs
+2026-12-26 15:46:09,399 - __main__ - INFO - Woolworths search 'planner' found 18 raw jobs
+2026-12-26 15:46:13,711 - __main__ - INFO - Woolworths search 'planning' found 13 raw jobs
+2026-12-26 15:46:17,147 - __main__ - INFO - Woolworths search 'marketing' found 0 raw jobs
+2026-12-26 15:46:20,205 - __main__ - INFO - Woolworths search 'crm' found 0 raw jobs
+2026-12-26 15:46:23,962 - __main__ - INFO - Woolworths search 'insights' found 0 raw jobs
+2026-12-26 15:46:23,963 - __main__ - INFO - Woolworths returned 68 raw jobs total (deduplicated)
+2026-12-26 15:46:23,963 - __main__ - INFO - Total unique jobs collected: 68
+2026-12-26 15:46:23,963 - __main__ - INFO - Jobs after location filter: 27
+2026-12-26 15:46:23,963 - __main__ - INFO - New candidates (not previously sent): 8
+2026-12-26 15:46:24,108 - __main__ - ERROR - Claude API scoring failed, falling back to keyword scoring: 401 Client Error: Unauthorized for url: https://api.anthropic.com/v1/messages
+2026-12-26 15:46:24,109 - __main__ - INFO -   [Keyword] Woolworths | Fleet Coordinator - NSW | score=2
+2026-12-26 15:46:24,109 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-26 15:46:24,109 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-26 15:46:24,109 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-26 15:46:24,109 - __main__ - INFO -   [Keyword] Woolworths | Cleaning and Trolley Collection | score=2
+2026-12-26 15:46:24,109 - __main__ - INFO -   [Keyword] Woolworths | Online Manager | score=2
+2026-12-26 15:46:24,110 - __main__ - INFO -   [Keyword] Woolworths | Grocery Manager | score=2
+2026-12-26 15:46:24,110 - __main__ - INFO -   [Keyword] Woolworths | Grocery Manager | score=2
+2026-12-26 15:46:24,110 - __main__ - INFO - No new matching jobs today
